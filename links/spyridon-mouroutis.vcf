@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Mouroutis;Spyros;;;
+FN:Spyridon Mouroutis
+TITLE:MEng in Electrical & Computer Engineering
+TEL;TYPE=CELL,VOICE:+306949323223
+EMAIL;TYPE=PREF,INTERNET:spmouroutis@gmail.com
+URL;TYPE=Portfolio:https://spyrosmouroutis.github.io/
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/smouroutis/
+URL;TYPE=GitHub:https://github.com/SpyrosMouroutis
+END:VCARD
